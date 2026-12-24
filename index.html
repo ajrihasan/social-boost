@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b10">
+<title>Social Boost — Social Media Growth</title>
+<style>
+:root{--bg:#0b0b10;--panel:#15151f;--panel2:#1d1928;--line:#302b3b;--purple:#9561ed;--purple2:#b58aff;--muted:#aaa4b5;--white:#f8f7fb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.5 Inter,system-ui,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:11px;padding:11px 15px;background:var(--purple);color:white;font-weight:700}button.secondary{background:#292536;border:1px solid var(--line)}button:disabled{opacity:.4;cursor:not-allowed}.wrap{max-width:1050px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 0 22px}.brand{display:flex;gap:12px;align-items:center;font-weight:900;letter-spacing:1px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#8d4fe4,#c18bff);display:grid;place-items:center;font-size:22px}.muted,small{color:var(--muted)}nav{display:flex;gap:7px;flex-wrap:wrap}nav button{background:#1b1a24;color:#c9c2d5;border:1px solid var(--line);padding:9px 12px}nav button.active{background:#39275a;color:white;border-color:#7751b6}.hero{padding:30px;border:1px solid #403052;border-radius:22px;background:radial-gradient(ellipse at top right,#39215c 0,transparent 55%),#171321;margin:8px 0 24px}.eyebrow{color:#c5a5ff;font-size:12px;font-weight:800;letter-spacing:1.4px}.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.08;margin:12px 0}.hero p{max-width:650px;color:#c5bdd2}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:19px;margin-bottom:14px}.card h3{margin:5px 0 8px}.platform{font-size:26px}.price{font-size:25px;font-weight:850;margin:9px 0}.tag{display:inline-block;background:#302344;color:#d4baff;border-radius:20px;padding:4px 9px;font-size:11px;font-weight:800}.field{display:grid;gap:7px;margin:14px 0}.field input,.field select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#101018;color:white}.field label{font-weight:700;font-size:13px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.hidden{display:none!important}.notice{padding:12px;border-radius:10px;background:#1b2b22;color:#b8f0c9;margin:12px 0}.warn{padding:12px;border-radius:10px;background:#302719;color:#f5d69a;margin:12px 0}.order{border-top:1px solid var(--line);padding:14px 0}.footer{border-top:1px solid var(--line);margin-top:35px;padding:22px 0;color:var(--muted);font-size:12px}.kpi{font-size:27px;font-weight:850}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:17px}a{color:#c6a4ff}
+</style>
+</head>
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">↗</div><div>SOCIAL BOOST<br><small>MEDIA GROWTH PANEL</small></div></div><nav id="nav"><button class="active" data-page="home">Beranda</button><button data-page="order">Pesan Layanan</button><button data-page="history">Pesanan Saya</button><button data-page="admin">Admin Demo</button></nav></header>
+<main>
+<section id="home">
+<div class="hero"><span class="eyebrow">PROMOSI DIGITAL YANG LEBIH TERARAH</span><h1>Kembangkan audiens.<br>Bangun brand.</h1><p>Kelola kebutuhan promosi Instagram dan TikTok dalam satu tempat. Fokus pada konten berkualitas, kampanye iklan resmi, dan pertumbuhan audiens yang nyata.</p><button onclick="show('order')">Mulai Pesan →</button></div>
+<h2>Layanan untuk kreator</h2><div class="grid">
+<div class="card"><div class="platform">◎</div><h3>Instagram</h3><p class="muted">Promosi konten, optimasi profil, dan strategi Reels.</p><button class="secondary" onclick="choosePlatform('Instagram')">Pilih Instagram</button></div>
+<div class="card"><div class="platform">♪</div><h3>TikTok</h3><p class="muted">Promosi video, strategi konten, dan optimasi akun.</p><button class="secondary" onclick="choosePlatform('TikTok')">Pilih TikTok</button></div>
+<div class="card"><div class="platform">✦</div><h3>Strategi Kreator</h3><p class="muted">Rencana konten dan evaluasi performa.</p><button class="secondary" onclick="show('order')">Lihat layanan</button></div></div>
+<h2>Paket layanan</h2><div class="grid" id="homePackages"></div>
+<div class="warn">Kami tidak menjual followers palsu, bot, atau interaksi buatan. Pertumbuhan tidak dijamin; hasil bergantung pada kualitas konten, target audiens, dan pelaksanaan kampanye.</div>
+</section>
+<section id="order" class="hidden"><h1>Pesan layanan</h1><p class="muted">Pilih layanan dan kirim permintaan. Ini adalah formulir demo yang tersimpan di browser perangkat ini.</p>
+<div class="card"><div class="field"><label>Platform</label><select id="platform"><option>Instagram</option><option>TikTok</option></select></div>
+<div class="field"><label>Jenis layanan</label><select id="service"><option>Promosi Konten</option><option>Optimasi Profil</option><option>Strategi Reels / TikTok</option><option>Konsultasi Pertumbuhan</option></select></div>
+<div class="field"><label>Paket</label><select id="package"><option value="Starter">Starter — Rp49.000 (simulasi)</option><option value="Growth">Growth — Rp99.000 (simulasi)</option><option value="Pro">Pro — Rp199.000 (simulasi)</option></select></div>
+<div class="field"><label>Username atau tautan profil</label><input id="username" placeholder="@username atau https://..."></div>
+<div class="field"><label>Catatan tujuan kampanye</label><input id="goal" placeholder="Contoh: mengenalkan portofolio desain"></div>
+<div class="field"><label>Metode pembayaran (belum terhubung)</label><select id="payment"><option>QRIS (menunggu integrasi)</option><option>Transfer bank (menunggu integrasi)</option></select></div>
+<div class="warn">Harga di atas hanya contoh tampilan. Jangan melakukan transfer ke rekening mana pun dari halaman demo ini. QRIS, verifikasi pembayaran, dan pemenuhan layanan belum terhubung.</div>
+<button id="submitOrder">Kirim permintaan demo</button><div id="orderMessage"></div></div></section>
+<section id="history" class="hidden"><h1>Pesanan saya</h1><p class="muted">Data disimpan lokal di browser ini, bukan di server.</p><div id="orders"></div></section>
+<section id="admin" class="hidden"><h1>Admin — mode demo</h1><div class="warn">Halaman admin ini tidak dilindungi login dan hanya membaca data dari browser yang sama. Jangan gunakan untuk menerima data pelanggan sungguhan.</div><div class="grid"><div class="card"><small>Total permintaan lokal</small><div class="kpi" id="count">0</div></div><div class="card"><small>Nilai paket simulasi</small><div class="kpi" id="total">Rp0</div></div></div><div id="adminOrders"></div><button class="secondary" onclick="exportOrders()">Ekspor data JSON</button></section>
+</main>
+<footer class="footer">SOCIAL BOOST © 2026 · Demo mandiri · Tanpa bot dan followers palsu.<br>Versi gratis ini belum memproses pembayaran atau menjalankan kampanye iklan otomatis.</footer>
+</div>
+<script>
+const prices={Starter:49000,Growth:99000,Pro:199000};
+const fmt=n=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(n);
+const getOrders=()=>JSON.parse(localStorage.getItem('sb_orders')||'[]');
+function saveOrders(a){localStorage.setItem('sb_orders',JSON.stringify(a))}
+function show(page){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(page).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));if(page==='history')renderOrders();if(page==='admin')renderAdmin();window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.page)));
+function choosePlatform(p){document.getElementById('platform').value=p;show('order')}
+function packageCard(name,desc){return `<div class="card"><span class="tag">${name==='Growth'?'PALING POPULER':'PAKET PROMOSI'}</span><h3>${name}</h3><div class="price">${fmt(prices[name])}</div><p class="muted">${desc}</p><button class="secondary" onclick="document.getElementById('package').value='${name}';show('order')">Pilih paket</button></div>`}
+document.getElementById('homePackages').innerHTML=packageCard('Starter','Kampanye awal dan arahan optimasi.')+packageCard('Growth','Strategi konten dan evaluasi berkala.')+packageCard('Pro','Perencanaan kampanye lebih lengkap.');
+document.getElementById('submitOrder').addEventListener('click',()=>{
+const username=document.getElementById('username').value.trim();if(!username){document.getElementById('orderMessage').innerHTML='<div class="warn">Isi username atau tautan profil terlebih dahulu.</div>';return}
+const p=document.getElementById('package').value;const order={id:'SB-'+Date.now().toString().slice(-7),platform:document.getElementById('platform').value,service:document.getElementById('service').value,package:p,username,goal:document.getElementById('goal').value,payment:document.getElementById('payment').value,price:prices[p],status:'Permintaan demo'};
+const a=getOrders();a.unshift(order);saveOrders(a);document.getElementById('orderMessage').innerHTML='<div class="notice">Permintaan demo tersimpan di browser ini. Belum ada pembayaran atau layanan yang diproses.</div>';document.getElementById('username').value='';});
+function renderOrders(){const a=getOrders();document.getElementById('orders').innerHTML=a.length?a.map(o=>`<div class="card order"><b>${o.id}</b> <span class="tag">${o.status}</span><h3>${o.platform} · ${o.service}</h3><p class="muted">${o.username} · Paket ${o.package}</p><b>${fmt(o.price)}</b><p class="muted">${o.payment}</p></div>`).join(''):'<div class="card">Belum ada permintaan.</div>'}
+function renderAdmin(){const a=getOrders();document.getElementById('count').textContent=a.length;document.getElementById('total').textContent=fmt(a.reduce((s,o)=>s+o.price,0));document.getElementById('adminOrders').innerHTML=a.map(o=>`<div class="card order"><b>${o.id}</b><h3>${o.platform} · ${o.username}</h3><p class="muted">${o.service} / ${o.package} / ${o.goal||'-'}</p></div>`).join('')||'<p class="muted">Belum ada permintaan.</p>'}
+function exportOrders(){const blob=new Blob([JSON.stringify(getOrders(),null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='social-boost-orders-demo.json';a.click();URL.revokeObjectURL(a.href)}
+</script></body></html>
